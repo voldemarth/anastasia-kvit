@@ -188,7 +188,7 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 <h3 id="need-dialog-title">Подробнее о курсе</h3>
 <p class="need-dialog-copy" id="need-dialog-copy"></p>
 <ul class="need-dialog-points" id="need-dialog-points"></ul>
-<button class="need-dialog-done" type="button">Понятно</button>
+<button class="need-dialog-done" type="button">Выбрать тариф</button>
 </dialog>
 <dialog aria-labelledby="dialog-title" id="purchase"><button aria-label="Закрыть" class="close" type="button">×</button><div class="kicker">Выбранный тариф</div><h3 id="dialog-title"></h3><div class="price" id="dialog-price"></div><p>Оплата пока не подключена. Это демонстрационная версия сайта: заявку можно скопировать, платёж не производится.</p><div class="dialog-actions"><button class="btn" id="copy-request" type="button">Скопировать текст заявки <span class="arrow">↗</span></button><button class="btn outline" id="back" type="button">Вернуться к тарифам</button></div><div class="status" id="copy-status" role="status"></div></dialog>
 <script>
@@ -220,7 +220,7 @@ document.querySelectorAll('#for .need[data-need]').forEach(card=>card.addEventLi
  needDialog.showModal();
 }));
 needDialog.querySelector('.need-close').addEventListener('click',()=>needDialog.close());
-needDialog.querySelector('.need-dialog-done').addEventListener('click',()=>needDialog.close());
+needDialog.querySelector('.need-dialog-done').addEventListener('click',()=>{needDialog.close();document.querySelector('#pricing')?.scrollIntoView({behavior:'smooth',block:'start'});});
 needDialog.addEventListener('click',event=>{if(event.target===needDialog)needDialog.close()});
 if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>document.querySelector('.mobile-cta').classList.toggle('hidden',e.isIntersecting)),{threshold:.08}).observe(document.querySelector('#pricing'))}
 </script></body></html>
