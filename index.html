@@ -164,12 +164,11 @@ const checkout={};const dialog=document.querySelector('#purchase');let selection
     training: '100% 100%'
   };
   try {
-    const manifestResponse = await fetch('./assets.json?v=2', { cache: 'no-store' });
+    const manifestResponse = await fetch('./assets.json?v=4', { cache: 'no-store' });
     if (!manifestResponse.ok) throw new Error('Cutout manifest unavailable');
     const manifest = await manifestResponse.json();
-    const spriteResponse = await fetch(manifest.sprite + '?v=2', { cache: 'no-store' });
-    if (!spriteResponse.ok) throw new Error('Cutout image data unavailable');
-    const encoded = (await spriteResponse.text()).replace(/\\s+/g, '');
+    const encoded = (manifest.spriteData || '').replace(/\\s+/g, '');
+    if (!encoded.startsWith('UklGR')) throw new Error('Cutout sprite data is missing');
     const binary = window.atob(encoded);
     const bytes = new Uint8Array(binary.length);
     for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
