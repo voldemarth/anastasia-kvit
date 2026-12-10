@@ -167,7 +167,7 @@ const checkout={};const dialog=document.querySelector('#purchase');let selection
     const manifestResponse = await fetch('./assets.json?v=4', { cache: 'no-store' });
     if (!manifestResponse.ok) throw new Error('Cutout manifest unavailable');
     const manifest = await manifestResponse.json();
-    const encoded = (manifest.spriteData || '').replace(/\\s+/g, '');
+    const encoded = (manifest.spriteData || '').replace(/\s+/g, '');
     if (!encoded.startsWith('UklGR')) throw new Error('Cutout sprite data is missing');
     const binary = window.atob(encoded);
     const bytes = new Uint8Array(binary.length);
