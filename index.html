@@ -138,23 +138,37 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 #for .need:not(.photo):not(.accent) p{color:#515151}
 #for .need:not(.photo):not(.accent) .index{color:#111}
 
-/* Interactive details for the six starting-point cards. */
+/* Scrollable, expanded information dialogs for the six starting-point cards. */
 #for .need[data-need]{cursor:pointer;text-align:left;font:inherit;color:inherit}
 #for .need[data-need]:focus-visible{outline:3px solid #e34a60;outline-offset:4px}
-#need-dialog{position:fixed;inset:0;margin:auto;width:min(560px,calc(100% - 32px));max-width:560px;max-height:min(82vh,680px);overflow:auto;border:1px solid #414145;border-radius:26px;padding:clamp(26px,5vw,40px);background:#171719;color:#fff;box-shadow:0 28px 90px #000b}
+#need-dialog{position:fixed;inset:0;margin:auto;width:min(600px,calc(100% - 32px));max-width:600px;height:min(86dvh,760px);max-height:86dvh;padding:0;overflow:hidden;flex-direction:column;border:1px solid #414145;border-radius:26px;background:#171719;color:#fff;box-shadow:0 28px 90px #000b}
 #need-dialog::backdrop{background:#000c;backdrop-filter:blur(6px)}
-#need-dialog .need-dialog-kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#ff7182;margin:0 42px 12px 0}
-#need-dialog h3{font-size:clamp(27px,5vw,36px);line-height:1.08;letter-spacing:-.04em;margin:0 34px 16px 0;color:#fff}
-#need-dialog .need-dialog-copy{font-size:16px;line-height:1.65;color:#dedee1;margin:0}
-#need-dialog .need-dialog-points{display:grid;gap:10px;list-style:none;padding:0;margin:20px 0 0}
-#need-dialog .need-dialog-points li{position:relative;padding-left:22px;color:#f1f1f2;font-size:14px;line-height:1.5}
-#need-dialog .need-dialog-points li:before{content:"";position:absolute;left:1px;top:.58em;width:7px;height:7px;border-radius:50%;background:#df344b}
-#need-dialog .need-dialog-done{width:100%;margin-top:26px;min-height:52px;background:#fff;color:#111;border:0;border-radius:100px;font:inherit;font-weight:800;cursor:pointer}
+#need-dialog[open]{display:flex;animation:needDialogIn .2s ease-out}
+#need-dialog .need-dialog-head{position:relative;flex:none;padding:30px 76px 20px 34px;border-bottom:1px solid #37373b;background:#171719}
+#need-dialog .need-dialog-kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#ff7182;margin:0 0 12px}
+#need-dialog h3{font-size:clamp(27px,5vw,36px);line-height:1.08;letter-spacing:-.04em;margin:0;color:#fff}
+#need-dialog .need-dialog-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:25px 34px 30px;scrollbar-width:thin;scrollbar-color:#555 #202023}
+#need-dialog .need-dialog-scroll::-webkit-scrollbar{width:8px}
+#need-dialog .need-dialog-scroll::-webkit-scrollbar-track{background:#202023;border-radius:8px}
+#need-dialog .need-dialog-scroll::-webkit-scrollbar-thumb{background:#555;border-radius:8px}
+#need-dialog .need-dialog-copy{font-size:16px;line-height:1.7;color:#dedee1;margin:0}
+#need-dialog .need-dialog-scroll-hint{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#ff8795;font-weight:800;margin:22px 0 0}
+#need-dialog .need-dialog-sections{display:grid;gap:23px;margin-top:24px}
+#need-dialog .need-dialog-section h4{font-size:17px;line-height:1.25;color:#fff;margin:0 0 9px;letter-spacing:-.02em}
+#need-dialog .need-dialog-section p{font-size:14px;line-height:1.7;color:#c9c9cd;margin:0}
+#need-dialog .need-dialog-section ul{display:grid;gap:9px;list-style:none;padding:0;margin:12px 0 0}
+#need-dialog .need-dialog-section li{position:relative;padding-left:20px;color:#eee;font-size:14px;line-height:1.55}
+#need-dialog .need-dialog-section li:before{content:"";position:absolute;left:1px;top:.58em;width:7px;height:7px;border-radius:50%;background:#df344b}
+#need-dialog .need-dialog-summary-title{font-size:17px;color:#fff;margin:25px 0 0}
+#need-dialog .need-dialog-points{display:grid;gap:10px;list-style:none;padding:0;margin:13px 0 0}
+#need-dialog .need-dialog-points li{position:relative;padding-left:22px;color:#f1f1f2;font-size:14px;line-height:1.55}
+#need-dialog .need-dialog-points li:before{content:"✓";position:absolute;left:0;top:0;color:#ff7182;font-weight:900}
+#need-dialog .need-dialog-footer{flex:none;padding:17px 34px calc(17px + env(safe-area-inset-bottom));border-top:1px solid #37373b;background:#171719}
+#need-dialog .need-dialog-done{width:100%;min-height:52px;background:#fff;color:#111;border:0;border-radius:100px;font:inherit;font-weight:800;cursor:pointer}
 #need-dialog .need-dialog-done:hover{background:#f1e7e9}
-#need-dialog .need-close{position:absolute;right:17px;top:13px;width:38px;height:38px;border:1px solid #454549;border-radius:50%;background:#242427;color:#fff;font-size:25px;line-height:1;cursor:pointer}
+#need-dialog .need-close{position:absolute;z-index:2;right:18px;top:18px;width:40px;height:40px;border:1px solid #454549;border-radius:50%;background:#242427;color:#fff;font-size:25px;line-height:1;cursor:pointer}
 @keyframes needDialogIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
-#need-dialog[open]{animation:needDialogIn .2s ease-out}
-@media(max-width:740px){#need-dialog{width:calc(100% - 24px);max-height:84vh;border-radius:22px;padding:27px 22px}#need-dialog .need-dialog-copy{font-size:15px}}
+@media(max-width:740px){#need-dialog{width:calc(100% - 24px);height:min(88dvh,780px);max-height:88dvh;border-radius:22px}#need-dialog .need-dialog-head{padding:26px 68px 18px 22px}#need-dialog .need-close{right:14px;top:14px}#need-dialog .need-dialog-scroll{padding:20px 22px 25px}#need-dialog .need-dialog-copy{font-size:15px}#need-dialog .need-dialog-footer{padding:14px 22px calc(14px + env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){#need-dialog[open]{animation:none}}
 
 #for .need.accent h3,#for .need.photo h3{color:#fff!important}
@@ -186,11 +200,18 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 <div class="mobile-cta"><a class="btn" href="#pricing">Выбрать тариф · от 2 490 ₽ <span class="arrow">↗</span></a></div>
 <dialog aria-labelledby="need-dialog-title" aria-describedby="need-dialog-copy" class="need-info-dialog" id="need-dialog">
 <button aria-label="Закрыть окно" class="need-close" type="button">×</button>
+<div class="need-dialog-head">
 <div class="need-dialog-kicker" id="need-dialog-kicker">Твоя точка старта</div>
 <h3 id="need-dialog-title">Подробнее о курсе</h3>
+</div>
+<div class="need-dialog-scroll" id="need-dialog-scroll" tabindex="0">
 <p class="need-dialog-copy" id="need-dialog-copy"></p>
+<div class="need-dialog-sections" id="need-dialog-sections"></div>
+<div class="need-dialog-scroll-hint">Подробности программы</div>
+<h4 class="need-dialog-summary-title">Коротко о главном</h4>
 <ul class="need-dialog-points" id="need-dialog-points"></ul>
-<button class="need-dialog-done" type="button">Выбрать тариф</button>
+</div>
+<div class="need-dialog-footer"><button class="need-dialog-done" type="button">Выбрать тариф</button></div>
 </dialog>
 
 <script>
@@ -203,17 +224,106 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
   const dialog=document.getElementById('need-dialog');
   if(!dialog) return;
   const details={
-    start:{kicker:'01 / Старт',title:'Не знаю, с чего начать',copy:'Курс рассчитан на 30 дней и помогает пройти путь последовательно: от знакомства с программой до регулярных занятий. Внутри — 15 домашних тренировок (3 раза в неделю), короткие образовательные уроки до 5 минут, материалы по нормализации питания и распорядку дня.',points:['Понятная программа на 30 дней','15 домашних тренировок — по 3 в неделю','Доступ к материалам курса — 30 дней']},
-    nutrition:{kicker:'02 / Питание',title:'Устала жить на диетах',copy:'Отдельный блок курса посвящён нормализации питания без жёстких ограничений. В уроках разбираются основы сбалансированного рациона, выбор продуктов и пищевые привычки — в том числе отношение к сладкому и перекусам без крайностей.',points:['Уроки по основам и нормализации питания','Сборник из 40 рецептов','Список продуктов на неделю']},
-    routine:{kicker:'03 / Режим',title:'На себя не хватает времени',copy:'В курсе есть отдельные короткие уроки о распорядке дня и восстановлении. Они посвящены режиму сна, отдыху, повседневной активности и тому, как организовать время для себя. Три тренировки в неделю можно заранее встроить в привычный график.',points:['Уроки по распорядку дня','Сон, отдых и восстановление','Три тренировочных занятия в неделю']},
-    movement:{kicker:'04 / Движение',title:'Хочу нравиться себе в зеркале',copy:'В программу входят 15 домашних тренировок для начинающего и среднего уровня подготовки. Анастасия объясняет технику упражнений непосредственно во время занятий: показывает, как выполнять движения и на что обращать внимание.',points:['15 домашних тренировок','Техника упражнений объясняется внутри занятий','Можно заниматься дома в удобное время в течение 30 дней']},
-    habits:{kicker:'05 / Привычки',title:'Начинаю и бросаю',copy:'Курс объединяет тренировки, питание и распорядок дня в одну последовательную 30-дневную программу. Короткие уроки помогают разобраться в каждом направлении и постепенно встроить новые действия в повседневную жизнь.',points:['План на 30 дней','Три тренировки в неделю','Короткие образовательные уроки — максимум 5 минут']},
-    support:{kicker:'06 / Поддержка',title:'Хочу заниматься с тренером',copy:'Формат обратной связи зависит от выбранного тарифа. Можно пройти программу самостоятельно, заниматься с обратной связью Анастасии или выбрать индивидуальное сопровождение.',points:['«Самостоятельный»: материалы курса без сопровождения','«С тренером»: закрытый чат, обратная связь, ответы на вопросы, проверка отчётов по питанию, разбор техники по видео и еженедельные встречи «Вопрос — ответ»','«Индивидуальный»: личный чат, индивидуальный план тренировок и рекомендации по питанию, 4 персональные онлайн-консультации и план на следующий месяц']}
+    start:{
+      kicker:'01 / Старт',
+      title:'Не знаю, с чего начать',
+      copy:'Если сложно понять, с чего начать и как соединить тренировки, питание и повседневный режим, программа помогает пройти эти направления последовательно. Это 30-дневный онлайн-курс с домашними тренировками и короткими образовательными уроками.',
+      sections:[
+        {title:'Как устроена программа',text:'В течение 30 дней ты получаешь доступ к материалам и проходишь программу в удобном темпе. В неё входят 15 домашних тренировок — ориентиром служат три занятия в неделю. Образовательные уроки длятся до пяти минут; полноценные тренировки идут отдельно.'},
+        {title:'Что входит в курс',text:'Программа объединяет несколько направлений, чтобы не ограничиваться только физической нагрузкой.',points:['Вводные материалы и уроки по тренировочному процессу','15 домашних тренировок с объяснением техники','Уроки по основам и нормализации питания','Материалы о распорядке дня, сне и восстановлении','Работа с полезными привычками','Сборник из 40 рецептов и список продуктов на неделю']},
+        {title:'Кому подойдёт',text:'Курс рассчитан на начинающий и средний уровень физической подготовки. Для занятий не требуется посещать спортзал: основная программа построена вокруг домашних тренировок.'}
+      ],
+      points:['30 дней доступа к программе','15 домашних тренировок — примерно по три в неделю','Короткие образовательные уроки до 5 минут']
+    },
+    nutrition:{
+      kicker:'02 / Питание',
+      title:'Устала жить на диетах',
+      copy:'Этот блок посвящён нормализации питания без голодовок и постоянных запретов. Вместо жёсткого списка ограничений программа знакомит с основами сбалансированного рациона и помогает внимательнее относиться к повседневным пищевым привычкам.',
+      sections:[
+        {title:'Какие темы разбираются',text:'В уроках рассматриваются основы сбалансированного рациона, выбор продуктов и организация питания в обычной жизни. Отдельное внимание уделяется пищевым привычкам, отношению к сладкому и перекусам — без крайностей и категоричных запретов.'},
+        {title:'Рецепты на каждый день',text:'В курс включён сборник из 40 рецептов. В нём собраны идеи для разных приёмов пищи.',points:['Завтраки','Обеды и ужины','Перекусы','Десерты']},
+        {title:'Планирование покупок',text:'Дополнительно предусмотрен список продуктов на неделю. Он помогает заранее продумать покупки и использовать рецепты как основу для организации питания.'},
+        {title:'Что будет в результате блока',text:'Ты познакомишься с принципами сбалансированного питания, получишь практические идеи блюд и материалы, к которым можно возвращаться в течение курса.'}
+      ],
+      points:['Уроки по основам и нормализации питания','Сборник из 40 рецептов','Список продуктов на неделю']
+    },
+    routine:{
+      kicker:'03 / Режим',
+      title:'На себя не хватает времени',
+      copy:'Когда в расписании много дел, тренировки и забота о себе часто откладываются. В программе есть отдельный блок о распорядке дня и восстановлении: он помогает посмотреть на сон, отдых, повседневную активность и время для занятий как на части одного режима.',
+      sections:[
+        {title:'Что разбирается в уроках',text:'Материалы посвящены режиму сна, отдыху, восстановлению и повседневной активности. Это не отдельный строгий распорядок, который нужно полностью перенести в свою жизнь, а темы, на которые стоит обратить внимание при организации дня.'},
+        {title:'Как встроить тренировки',text:'В программе предусмотрено 15 домашних тренировок. Ориентир — три занятия в неделю. Можно заранее выбрать удобные дни и время, чтобы занятия стали частью привычного расписания.'},
+        {title:'Время для себя — тоже часть плана',text:'Блок помогает уделить внимание тому, как распределяется время в течение дня, где можно предусмотреть отдых и как не забывать о собственных потребностях в повседневной суете.'},
+        {title:'Материалы курса',text:'В течение 30 дней доступны уроки по распорядку дня, сну и восстановлению, а также домашние тренировки и остальные материалы основной программы.'}
+      ],
+      points:['Уроки по распорядку дня','Темы сна, отдыха и восстановления','15 домашних тренировок в рамках 30-дневной программы']
+    },
+    movement:{
+      kicker:'04 / Движение',
+      title:'Хочу нравиться себе в зеркале',
+      copy:'Тренировочная часть курса построена вокруг домашних занятий. В программе — 15 полноценных тренировок для начинающего и среднего уровня подготовки. Анастасия объясняет технику упражнений непосредственно во время занятий.',
+      sections:[
+        {title:'Что входит в тренировочную программу',text:'В курс включены 15 домашних тренировок. Это отдельные полноценные занятия, а не короткие образовательные видео. Программа рассчитана на 30 дней; ориентировочная частота — три тренировки в неделю.'},
+        {title:'Объяснение техники во время занятий',text:'Анастасия показывает, как выполнять упражнения, и объясняет, на что обратить внимание. Не нужно отдельно искать объяснения к каждому движению: демонстрация и комментарии встроены в тренировочный процесс.'},
+        {title:'Где и когда заниматься',text:'Для основной программы не требуется ходить в спортзал. Материалы доступны онлайн в течение 30 дней, поэтому заниматься можно дома и выбирать удобное время.'},
+        {title:'Уровень подготовки',text:'Курс рассчитан на начинающий и средний уровень. Нагрузку важно соотносить со своими возможностями. Если есть заболевания, травмы или медицинские ограничения, допустимую нагрузку следует предварительно обсудить с врачом.'}
+      ],
+      points:['15 полноценных домашних тренировок','Объяснение техники внутри занятий','Начинающий и средний уровень подготовки']
+    },
+    habits:{
+      kicker:'05 / Привычки',
+      title:'Начинаю и бросаю',
+      copy:'Курс объединяет тренировки, питание и распорядок дня в одну 30-дневную программу. Такой формат позволяет работать не с одной отдельной задачей, а сразу с несколькими направлениями повседневного образа жизни.',
+      sections:[
+        {title:'Почему программа состоит из нескольких направлений',text:'Регулярность занятий связана не только с самими тренировками. На повседневный ритм также влияют питание, сон, восстановление и организация времени. Поэтому все эти темы собраны в одной программе.'},
+        {title:'Что помогает выстроить систему',text:'В курсе предусмотрены короткие образовательные уроки и практические материалы.',points:['15 домашних тренировок — ориентир три раза в неделю','Уроки по нормализации питания и пищевым привычкам','Материалы о сне, отдыхе и распорядке дня','Уроки о регулярности, работе над ошибками и возвращении к режиму']},
+        {title:'Не только на время курса',text:'Отдельная часть программы посвящена закреплению изменений и дальнейшим самостоятельным шагам после завершения курса. Это помогает определить, какие действия хочется сохранить в повседневной жизни.'},
+        {title:'Формат',text:'Образовательные уроки длятся до пяти минут. Доступ ко всем материалам основной программы предоставляется на 30 дней.'}
+      ],
+      points:['Единая программа на 30 дней','Тренировки, питание и распорядок дня','Материалы о регулярности и закреплении изменений']
+    },
+    support:{
+      kicker:'06 / Поддержка',
+      title:'Хочу заниматься с тренером',
+      copy:'Можно выбрать один из трёх форматов прохождения курса. Основная 30-дневная программа остаётся общей, а тариф определяет, какой объём обратной связи и персональной работы будет доступен.',
+      sections:[
+        {title:'Самостоятельный — 2 490 ₽',text:'30 дней доступа к основной программе без сопровождения. Включены 15 домашних тренировок, образовательные уроки, материалы по питанию, распорядку дня и привычкам, сборник из 40 рецептов и список продуктов на неделю.'},
+        {title:'С тренером — 3 900 ₽',text:'Всё содержание самостоятельного тарифа и обратная связь Анастасии в течение курса.',points:['Закрытый чат участниц','Ответы на вопросы по тренировкам и питанию','Проверка отчётов по питанию','Разбор техники по присланным видео','Еженедельные встречи «Вопрос — ответ»']},
+        {title:'Индивидуальный — 8 900 ₽',text:'Всё из тарифа «С тренером» и персональное сопровождение в течение 30 дней. На странице курса указано ограничение — до пяти мест.',points:['Личный чат с Анастасией','Индивидуальный план тренировок','Индивидуальные рекомендации по питанию','Четыре персональные онлайн-консультации','План тренировок на следующий месяц']},
+        {title:'Как выбрать формат',text:'Если комфортно заниматься самостоятельно, подойдёт первый тариф. Если важны ответы на вопросы и обратная связь по ходу курса — второй. Если нужна индивидуальная работа с персональным планом и консультациями — третий.'}
+      ],
+      points:['Во всех тарифах — основная 30-дневная программа','Объём обратной связи зависит от выбранного тарифа','Индивидуальный тариф рассчитан максимум на пять мест']
+    }
   };
   const title=dialog.querySelector('#need-dialog-title');
   const kicker=dialog.querySelector('#need-dialog-kicker');
   const copy=dialog.querySelector('#need-dialog-copy');
+  const sections=dialog.querySelector('#need-dialog-sections');
   const list=dialog.querySelector('#need-dialog-points');
+  const scrollArea=dialog.querySelector('#need-dialog-scroll');
+  function addSection(item){
+    const section=document.createElement('section');
+    section.className='need-dialog-section';
+    const heading=document.createElement('h4');
+    heading.textContent=item.title;
+    section.appendChild(heading);
+    if(item.text){
+      const paragraph=document.createElement('p');
+      paragraph.textContent=item.text;
+      section.appendChild(paragraph);
+    }
+    if(item.points&&item.points.length){
+      const ul=document.createElement('ul');
+      item.points.forEach(function(point){
+        const li=document.createElement('li');
+        li.textContent=point;
+        ul.appendChild(li);
+      });
+      section.appendChild(ul);
+    }
+    sections.appendChild(section);
+  }
   document.addEventListener('click',function(event){
     const card=event.target.closest('#for .need[data-need]');
     if(!card) return;
@@ -224,11 +334,14 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
     kicker.textContent=item.kicker;
     title.textContent=item.title;
     copy.textContent=item.copy;
+    sections.replaceChildren();
+    item.sections.forEach(addSection);
     list.replaceChildren(...item.points.map(function(point){
       const li=document.createElement('li');
       li.textContent=point;
       return li;
     }));
+    scrollArea.scrollTop=0;
     if(!dialog.open && typeof dialog.showModal==='function') dialog.showModal();
     else if(!dialog.open) dialog.setAttribute('open','');
   },true);
@@ -238,6 +351,6 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
     document.getElementById('pricing')?.scrollIntoView({behavior:'smooth',block:'start'});
   });
   dialog.addEventListener('click',function(event){if(event.target===dialog) dialog.close()});
-})();
+})();;
 </script>
 </body></html>
