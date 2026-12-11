@@ -197,7 +197,6 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 .review-copy h3{margin:0 0 18px;color:#fff;font-size:clamp(27px,3vw,39px);line-height:1.08;letter-spacing:-.035em;font-weight:800}
 .review-copy p{margin:0 0 20px;color:rgba(255,255,255,.78);font-size:16px;line-height:1.72}
 .review-copy blockquote{margin:0;padding:17px 20px;border-left:3px solid #d84a61;border-radius:0 14px 14px 0;background:rgba(255,255,255,.045);color:#fff;font-size:15px;line-height:1.6}
-.review-result{margin-top:16px;color:#e5a0ad;font-size:12px;line-height:1.55;font-weight:650}
 .review-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
 .review-arrow{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:#171719;color:#fff;font-size:21px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
 .review-arrow:hover{background:#29292d;border-color:rgba(255,255,255,.38);transform:translateY(-1px)}
@@ -243,7 +242,7 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
       <div class="review-track" id="review-track" tabindex="0" aria-label="Истории участниц. Используйте стрелки на клавиатуре или свайпайте для просмотра.">
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo" src="assets/review-1.webp" alt="Оригинальный скриншот переписки с отзывами участниц" loading="lazy" decoding="async">
+            <img class="review-photo" src="assets/review-1.webp?v=original-20261211" alt="Оригинальный скриншот переписки с отзывами участниц" loading="eager" fetchpriority="high" decoding="async">
             <span class="review-image-label">Оригинальный отзыв</span>
           </div>
           <div class="review-copy">
@@ -255,13 +254,12 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
             <h3>Когда тренировки можно встроить в свою жизнь</h3>
             <p>Катя пришла ко мне с желанием похудеть и подтянуть тело, но из-за офисной работы и постоянной занятости почти не находила времени на себя. Мы подобрали комфортный план домашних тренировок и постепенно встроили занятия в её расписание. Параллельно разобрали питание без жёстких запретов. В результате Катя стала регулярнее заниматься, почувствовала себя увереннее и увидела первые изменения. В этом примере результат по весу — минус 5 кг.</p>
             <blockquote>«Спасибо тебе за дистанционное ведение, это настолько удобно ❤️ У меня минус пять кг»</blockquote>
-            <div class="review-result">В отзыве участница сама отметила и удобство формата, и свой результат.</div>
-          </div>
+            </div>
         </article>
 
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo" src="assets/review-2.webp" alt="Оригинальный скриншот переписки участницы о тренировках и изменениях тела" loading="lazy" decoding="async">
+            <img class="review-photo" src="assets/review-2.webp?v=original-20261211" alt="Оригинальный скриншот переписки участницы о тренировках и изменениях тела" loading="lazy" decoding="async">
             <span class="review-image-label">Оригинальный отзыв</span>
           </div>
           <div class="review-copy">
@@ -273,13 +271,12 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
             <h3>Когда появляется желание двигаться дальше</h3>
             <p>Алина работала из дома и заметила, что стала меньше двигаться, а тренировки постоянно откладывала на потом. Мы начали с посильного графика и коротких понятных шагов, чтобы занятия не конкурировали с работой и домашними делами. Постепенно появилась регулярность, Алина стала замечать изменения в теле и написала, что теперь ей самой хочется больше ходить и тренироваться.</p>
             <blockquote>«Уже вижу как тело меняется 😍 Теперь хочется ходить ходить и пахать»</blockquote>
-            <div class="review-result">В этой истории особенно заметно, как вместе с физическими изменениями растёт собственная мотивация.</div>
-          </div>
+            </div>
         </article>
 
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo" src="assets/review-3.webp" alt="Оригинальный скриншот сообщения участницы после тренировки" loading="lazy" decoding="async">
+            <img class="review-photo" src="assets/review-3.webp?v=original-20261211" alt="Оригинальный скриншот сообщения участницы после тренировки" loading="lazy" decoding="async">
             <span class="review-image-label">Оригинальный отзыв</span>
           </div>
           <div class="review-copy">
@@ -291,13 +288,12 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
             <h3>Почувствовать тело и научиться двигаться правильно</h3>
             <p>Светлана пришла ко мне после долгого перерыва в тренировках. Она жаловалась, что много времени проводит в бытовых делах, а на себя сил почти не остаётся. Мы начали с комфортной нагрузки, уделили внимание технике и упражнениям для спины и плеч. После одной из тренировок Светлана написала, что впервые за долгое время почувствовала спину и смогла расправить плечи. Для неё это стало хорошей мотивацией продолжать.</p>
             <blockquote>«Впервые за оооочень долгое время, кажется, я чувствую свою спину 😀 и даже могу развести плечи!»</blockquote>
-            <div class="review-result">В отзыве участница отдельно поблагодарила за тренировку и объяснение техники.</div>
-          </div>
+            </div>
         </article>
 
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo" src="assets/review-4.webp" alt="Оригинальный скриншот с фотографиями прогресса и перепиской участницы" loading="lazy" decoding="async">
+            <img class="review-photo" src="assets/review-4.webp?v=original-20261211" alt="Оригинальный скриншот с фотографиями прогресса и перепиской участницы" loading="lazy" decoding="async">
             <span class="review-image-label">Оригинальный отзыв и фото прогресса</span>
           </div>
           <div class="review-copy">
@@ -309,13 +305,12 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
             <h3>Когда результат становится заметен самой участнице</h3>
             <p>Марина хотела не просто снизить вес, а сделать фигуру более подтянутой и гармоничной. Мы выстроили последовательную работу над пропорциями, уделили внимание спине и постепенно усложняли упражнения. Когда Марина сравнила фотографии прогресса, она написала, что результат кажется ей колоссальным и что сама не ожидала таких изменений.</p>
             <blockquote>«Мне кажется результат колоссальный. Я даже не думала что такой результат 😍»</blockquote>
-            <div class="review-result">Оценка изменений приведена по словам самой участницы в переписке.</div>
-          </div>
+            </div>
         </article>
 
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo" src="assets/review-5.webp" alt="Оригинальный скриншот с историей годового прогресса участницы" loading="lazy" decoding="async">
+            <img class="review-photo" src="assets/review-5.webp?v=original-20261211" alt="Оригинальный скриншот с историей годового прогресса участницы" loading="lazy" decoding="async">
             <span class="review-image-label">Оригинальный отзыв о прогрессе за год</span>
           </div>
           <div class="review-copy">
@@ -327,8 +322,7 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
             <h3>Минус 9–10 кг за год последовательной работы</h3>
             <p>Елена хотела постепенно изменить форму и выстроить режим, которого получится придерживаться не пару недель, а долго. Мы сделали акцент на регулярных тренировках, контроле техники и последовательном увеличении нагрузки. В питании она ориентировалась на КБЖУ. Через год Елена подвела итоги своей работы: по её словам, удалось сбросить 9–10 кг. Для меня это пример того, как последовательность помогает двигаться к долгосрочной цели.</p>
             <blockquote>«По моему прогрессу спустя 1 год тренировок: сбросила 9–10 кг»</blockquote>
-            <div class="review-result">Срок и результат указаны самой участницей в исходном сообщении.</div>
-          </div>
+            </div>
         </article>
       </div>
 
