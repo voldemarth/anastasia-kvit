@@ -188,7 +188,7 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 .review-visual{position:relative;min-height:450px;height:clamp(450px,44vw,590px);display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:22px;background:#09090a;border:1px solid rgba(255,255,255,.08);padding:0}
 .review-photo{display:block;width:100%;height:100%;max-height:590px}
 .review-photo--portrait{object-fit:cover;object-position:center}
-.review-photo--compare{object-fit:cover;object-position:center 32%;background:#101012}
+.review-photo--compare{object-fit:contain;object-position:center;background:#101012}
 .review-image-label{position:absolute;left:18px;bottom:18px;padding:8px 12px;border-radius:999px;background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.16);color:#f2eff0;font-size:11px;letter-spacing:.04em}
 .review-copy{padding:10px 0;max-width:690px}
 .review-profile{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:22px}
@@ -208,7 +208,7 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 .review-count{min-width:48px;color:rgba(255,255,255,.55);font-size:11px;font-variant-numeric:tabular-nums;letter-spacing:.08em}
 .review-note{max-width:800px;margin:15px auto 0;color:rgba(255,255,255,.48);font-size:12px;line-height:1.55;text-align:center}
 @media(max-width:850px){.review-slide{grid-template-columns:minmax(240px,.85fr) minmax(0,1.15fr);gap:22px}.review-visual{height:460px;min-height:360px}.review-copy p{font-size:15px}}
-@media(max-width:640px){.review-heading{align-items:start}.review-slider{margin-top:22px}.review-slide{grid-template-columns:1fr;gap:20px;padding:16px;border-radius:22px}.review-visual{height:auto;min-height:0;aspect-ratio:4/5;max-height:470px}.review-photo{max-height:450px}.review-photo--compare{object-fit:cover;object-position:center 32%}.review-image-label{left:14px;bottom:13px;font-size:10px}.review-copy{padding:4px 2px 6px}.review-profile{margin-bottom:15px}.review-eyebrow{margin-bottom:12px;font-size:9px}.review-copy h3{font-size:27px;margin-bottom:12px}.review-copy p{font-size:14px;line-height:1.65;margin-bottom:15px}.review-copy blockquote{padding:14px 15px;font-size:14px}.review-controls{gap:10px;margin-top:16px}.review-arrow{width:38px;height:38px}.review-note{font-size:11px;padding:0 10px}}
+@media(max-width:640px){.review-heading{align-items:start}.review-slider{margin-top:22px}.review-slide{grid-template-columns:1fr;gap:20px;padding:16px;border-radius:22px}.review-visual{height:auto;min-height:0;aspect-ratio:4/5;max-height:470px}.review-photo{max-height:450px}.review-photo--compare{object-fit:contain;object-position:center}.review-image-label{left:14px;bottom:13px;font-size:10px}.review-copy{padding:4px 2px 6px}.review-profile{margin-bottom:15px}.review-eyebrow{margin-bottom:12px;font-size:9px}.review-copy h3{font-size:27px;margin-bottom:12px}.review-copy p{font-size:14px;line-height:1.65;margin-bottom:15px}.review-copy blockquote{padding:14px 15px;font-size:14px}.review-controls{gap:10px;margin-top:16px}.review-arrow{width:38px;height:38px}.review-note{font-size:11px;padding:0 10px}}
 @media(prefers-reduced-motion:reduce){.review-track{scroll-behavior:auto}.review-arrow,.review-dot{transition:none}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Roboto+Condensed:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet"></head><body>
 <header><div class="wrap nav"><a aria-label="Анастасия Квит — главная" class="logo" href="#home">КВИТ<span class="punct">.</span><small>АНАСТАСИЯ КВИТ</small></a><nav aria-label="Навигация" class="links" id="navlinks"><a href="#for">Для кого</a><a href="#program">Программа</a><a href="#video">Видео</a><a href="#author">О тренере</a><a href="#pricing">Тарифы</a><a href="#faq">Вопросы</a></nav><a class="btn" href="#pricing">Выбрать тариф <span class="arrow">↗</span></a><button aria-controls="navlinks" aria-expanded="false" aria-label="Открыть меню" class="menu" type="button">Меню ☰</button></div></header>
@@ -261,7 +261,7 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo review-photo--compare" src="assets/review-4.webp" alt="Фото прогресса участницы и переписка о заметных изменениях" loading="lazy" decoding="async">
+            <img class="review-photo review-photo--compare" src="assets/case-before-after.jpg" alt="Фото прогресса участницы и переписка о заметных изменениях" loading="lazy" decoding="async">
             <span class="review-image-label">Фото до / после</span>
           </div>
           <div class="review-copy">
