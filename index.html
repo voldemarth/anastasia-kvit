@@ -178,6 +178,7 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 
 
 /* Participant case stories */
+
 .review-stories{overflow:hidden}
 .review-heading{align-items:end}
 .review-heading>p{max-width:470px}
@@ -185,11 +186,9 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 .review-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none;outline:none}
 .review-track::-webkit-scrollbar{display:none}
 .review-slide{min-width:0;scroll-snap-align:start;display:grid;grid-template-columns:minmax(300px,.88fr) minmax(0,1.12fr);gap:clamp(28px,4.2vw,58px);align-items:center;padding:clamp(22px,3.2vw,38px);border:1px solid rgba(255,255,255,.09);border-radius:28px;background:linear-gradient(135deg,#1b1b1e 0%,#111113 100%);box-shadow:0 18px 55px rgba(0,0,0,.16)}
-.review-visual{position:relative;min-height:450px;height:clamp(450px,44vw,590px);display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:22px;background:#09090a;border:1px solid rgba(255,255,255,.08);padding:0}
-.review-photo{display:block;width:100%;height:100%;max-height:590px}
-.review-photo--portrait{object-fit:cover;object-position:center}
-.review-photo--compare{object-fit:contain;object-position:center;background:#101012}
-.review-image-label{position:absolute;left:18px;bottom:18px;padding:8px 12px;border-radius:999px;background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.16);color:#f2eff0;font-size:11px;letter-spacing:.04em}
+.review-visual{position:relative;min-height:0;height:auto;max-height:640px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:18px;background:#09090a;border:1px solid rgba(255,255,255,.08);padding:0}
+.review-photo{display:block;width:100%;height:auto;max-height:640px;object-fit:contain;object-position:center;background:#09090a}
+.review-image-label{position:absolute;left:14px;bottom:14px;padding:8px 12px;border-radius:999px;background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.16);color:#f2eff0;font-size:10px;letter-spacing:.04em}
 .review-copy{padding:10px 0;max-width:690px}
 .review-profile{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:22px}
 .review-profile-name{color:#fff;font-size:14px;font-weight:800}
@@ -207,8 +206,8 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 .review-dot[aria-current="true"]{width:24px;border-radius:99px;background:#d84a61}
 .review-count{min-width:48px;color:rgba(255,255,255,.55);font-size:11px;font-variant-numeric:tabular-nums;letter-spacing:.08em}
 .review-note{max-width:800px;margin:15px auto 0;color:rgba(255,255,255,.48);font-size:12px;line-height:1.55;text-align:center}
-@media(max-width:850px){.review-slide{grid-template-columns:minmax(240px,.85fr) minmax(0,1.15fr);gap:22px}.review-visual{height:460px;min-height:360px}.review-copy p{font-size:15px}}
-@media(max-width:640px){.review-heading{align-items:start}.review-slider{margin-top:22px}.review-slide{grid-template-columns:1fr;gap:20px;padding:16px;border-radius:22px}.review-visual{height:auto;min-height:0;aspect-ratio:4/5;max-height:470px}.review-photo{max-height:450px}.review-photo--compare{object-fit:contain;object-position:center}.review-image-label{left:14px;bottom:13px;font-size:10px}.review-copy{padding:4px 2px 6px}.review-profile{margin-bottom:15px}.review-eyebrow{margin-bottom:12px;font-size:9px}.review-copy h3{font-size:27px;margin-bottom:12px}.review-copy p{font-size:14px;line-height:1.65;margin-bottom:15px}.review-copy blockquote{padding:14px 15px;font-size:14px}.review-controls{gap:10px;margin-top:16px}.review-arrow{width:38px;height:38px}.review-note{font-size:11px;padding:0 10px}}
+@media(max-width:850px){.review-slide{grid-template-columns:minmax(240px,.85fr) minmax(0,1.15fr);gap:22px}.review-visual,.review-photo{max-height:560px}.review-copy p{font-size:15px}}
+@media(max-width:640px){.review-heading{align-items:start}.review-slider{margin-top:22px}.review-slide{grid-template-columns:1fr;gap:20px;padding:16px;border-radius:22px}.review-visual{height:auto;min-height:0;max-height:62vh;aspect-ratio:auto}.review-photo{width:auto;max-width:100%;max-height:62vh}.review-image-label{left:12px;bottom:12px;font-size:10px}.review-copy{padding:4px 2px 6px}.review-profile{margin-bottom:15px}.review-eyebrow{margin-bottom:12px;font-size:9px}.review-copy h3{font-size:27px;margin-bottom:12px}.review-copy p{font-size:14px;line-height:1.65;margin-bottom:15px}.review-copy blockquote{padding:14px 15px;font-size:14px}.review-controls{gap:10px;margin-top:16px}.review-arrow{width:38px;height:38px}.review-note{font-size:11px;padding:0 10px}}
 @media(prefers-reduced-motion:reduce){.review-track{scroll-behavior:auto}.review-arrow,.review-dot{transition:none}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Roboto+Condensed:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet"></head><body>
 <header><div class="wrap nav"><a aria-label="Анастасия Квит — главная" class="logo" href="#home">КВИТ<span class="punct">.</span><small>АНАСТАСИЯ КВИТ</small></a><nav aria-label="Навигация" class="links" id="navlinks"><a href="#for">Для кого</a><a href="#program">Программа</a><a href="#video">Видео</a><a href="#author">О тренере</a><a href="#pricing">Тарифы</a><a href="#faq">Вопросы</a></nav><a class="btn" href="#pricing">Выбрать тариф <span class="arrow">↗</span></a><button aria-controls="navlinks" aria-expanded="false" aria-label="Открыть меню" class="menu" type="button">Меню ☰</button></div></header>
@@ -229,69 +228,106 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 <section class="sec" id="author"><div class="wrap"><div class="author"><div class="image-frame author-photo-frame"><img alt="Портрет Анастасии Квит в фитнес-клубе" decoding="async" loading="lazy" src="assets/kvit-trainer-selfie.webp"/></div><div class="bio"><div class="kicker">Автор курса</div><h2>Анастасия<br/><span class="red">Квит.</span></h2><p>Фитнес-тренер. В основе курса — практический подход к тренировкам, нормализации питания и формированию привычек, которые можно поддерживать в обычной жизни.</p><div class="bio-stats"><div><strong>14 лет</strong><span>в фитнесе</span></div></div><p>Выбирай самостоятельный формат или прохождение с обратной связью и индивидуальным сопровождением.</p><a class="btn outline" href="#pricing">Присоединиться к курсу <span class="arrow">↗</span></a></div></div></div></section>
 
 
+
 <section class="sec review-stories" id="reviews">
   <div class="wrap">
     <div class="heading review-heading">
       <div>
-        <div class="kicker">Реальные истории</div>
+        <div class="kicker">Отзывы и результаты</div>
         <h2>Истории <span class="red">участниц</span></h2>
       </div>
-      <p>Не просто отзывы, а небольшие истории о процессе: над чем работали, что меняли и какие результаты участницы отмечают сами.</p>
+      <p>За каждым отзывом — свой путь, регулярная работа и изменения, которые участницы замечают сами.</p>
     </div>
 
     <div class="review-slider">
       <div class="review-track" id="review-track" tabindex="0" aria-label="Истории участниц. Используйте стрелки на клавиатуре или свайпайте для просмотра.">
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo review-photo--portrait" src="assets/case-year.webp" alt="Фотография участницы после года тренировок" loading="lazy" decoding="async">
-            <span class="review-image-label">Прогресс за 1 год</span>
+            <img class="review-photo" src="assets/review-1.webp" alt="Оригинальный скриншот переписки с отзывами участниц" loading="lazy" decoding="async">
+            <span class="review-image-label">Оригинальный отзыв</span>
           </div>
           <div class="review-copy">
             <div class="review-profile">
               <span class="review-profile-name">Участница программы</span>
-              <span class="review-profile-meta">1 год тренировок</span>
+              <span class="review-profile-meta">Дистанционное сопровождение</span>
             </div>
-            <div class="review-eyebrow">ИСТОРИЯ 01 / ДОЛГОСРОЧНЫЙ РЕЗУЛЬТАТ</div>
-            <h3>Минус 9–10 кг за год — результат последовательной работы</h3>
-            <p>В течение года мы последовательно работали над физической формой: постепенно увеличивали рабочие веса и уделяли отдельное внимание спине. В питании участница придерживалась подсчёта КБЖУ. Спустя год она сама подвела итоги: минус 9–10 кг и размер одежды XS. Для меня важно, что за этими цифрами стоит длительная работа, а не попытка получить быстрый результат за несколько недель.</p>
-            <blockquote>«По моему прогрессу спустя 1 год тренировок: сбросила 9–10 кг. Размер одежды XS»</blockquote>
-            <div class="review-result">Результат и срок указаны самой участницей в её сообщении.</div>
+            <div class="review-eyebrow">ИСТОРИЯ 01 / УДОБНЫЙ ФОРМАТ</div>
+            <h3>Когда тренировки можно встроить в свою жизнь</h3>
+            <p>В переписке участница написала, что дистанционное ведение оказалось для неё очень удобным. Она также поделилась результатом — минус 5 кг. Мне важно, чтобы занятия не становились ещё одной сложной обязанностью: мы ищем формат, который можно сочетать с привычным ритмом жизни.</p>
+            <blockquote>«Спасибо тебе за дистанционное ведение, это настолько удобно ❤️ У меня минус пять кг»</blockquote>
+            <div class="review-result">В отзыве участница сама отметила и удобство формата, и свой результат.</div>
           </div>
         </article>
 
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo review-photo--compare" src="assets/case-before-after.jpg" alt="Фото прогресса участницы и переписка о заметных изменениях" loading="lazy" decoding="async">
-            <span class="review-image-label">Фото до / после</span>
+            <img class="review-photo" src="assets/review-2.webp" alt="Оригинальный скриншот переписки участницы о тренировках и изменениях тела" loading="lazy" decoding="async">
+            <span class="review-image-label">Оригинальный отзыв</span>
+          </div>
+          <div class="review-copy">
+            <div class="review-profile">
+              <span class="review-profile-name">Участница программы</span>
+              <span class="review-profile-meta">Изменения и мотивация</span>
+            </div>
+            <div class="review-eyebrow">ИСТОРИЯ 02 / МОТИВАЦИЯ</div>
+            <h3>Когда появляется желание двигаться дальше</h3>
+            <p>Участница делилась со мной, что старается соблюдать рекомендации и уже замечает, как меняется тело. А ещё написала, что теперь ей самой хочется больше ходить и тренироваться. Для меня это важный момент: постепенно движение перестаёт быть обязанностью и становится тем, чего действительно хочется.</p>
+            <blockquote>«Уже вижу как тело меняется 😍 Теперь хочется ходить ходить и пахать»</blockquote>
+            <div class="review-result">В этой истории особенно заметно, как вместе с физическими изменениями растёт собственная мотивация.</div>
+          </div>
+        </article>
+
+        <article class="review-slide">
+          <div class="review-visual">
+            <img class="review-photo" src="assets/review-3.webp" alt="Оригинальный скриншот сообщения участницы после тренировки" loading="lazy" decoding="async">
+            <span class="review-image-label">Оригинальный отзыв</span>
+          </div>
+          <div class="review-copy">
+            <div class="review-profile">
+              <span class="review-profile-name">Участница программы</span>
+              <span class="review-profile-meta">Техника упражнений</span>
+            </div>
+            <div class="review-eyebrow">ИСТОРИЯ 03 / САМОЧУВСТВИЕ</div>
+            <h3>Почувствовать тело и научиться двигаться правильно</h3>
+            <p>После тренировки участница написала, что впервые за долгое время почувствовала спину и смогла расправить плечи. Она также отметила, что хочет научиться выполнять упражнения в соответствии с техникой. Поэтому во время занятий я объясняю движения и обращаю внимание на правильное выполнение упражнений.</p>
+            <blockquote>«Впервые за оооочень долгое время, кажется, я чувствую свою спину 😀 и даже могу развести плечи!»</blockquote>
+            <div class="review-result">В отзыве участница отдельно поблагодарила за тренировку и объяснение техники.</div>
+          </div>
+        </article>
+
+        <article class="review-slide">
+          <div class="review-visual">
+            <img class="review-photo" src="assets/review-4.webp" alt="Оригинальный скриншот с фотографиями прогресса и перепиской участницы" loading="lazy" decoding="async">
+            <span class="review-image-label">Оригинальный отзыв и фото прогресса</span>
           </div>
           <div class="review-copy">
             <div class="review-profile">
               <span class="review-profile-name">Участница программы</span>
               <span class="review-profile-meta">Работа над формой</span>
             </div>
-            <div class="review-eyebrow">ИСТОРИЯ 02 / ИЗМЕНЕНИЯ ФИГУРЫ</div>
-            <h3>Когда сама участница замечает большие изменения</h3>
-            <p>В этой работе мы делали акцент на пропорциях, детализации фигуры и работе со спиной. Когда участница прислала мне фотографии прогресса, она написала, что результат кажется ей колоссальным и что сама не ожидала таких изменений. Для меня особенно ценно, когда девушка начинает замечать собственный прогресс и с интересом продолжает работу.</p>
-            <blockquote>«Мне кажется, результат колоссальный. Я даже не думала, что такой результат 😍»</blockquote>
-            <div class="review-result">В отзыве участница сама оценивает изменения как очень заметные.</div>
+            <div class="review-eyebrow">ИСТОРИЯ 04 / ИЗМЕНЕНИЯ ФИГУРЫ</div>
+            <h3>Когда результат становится заметен самой участнице</h3>
+            <p>В этой работе мы уделяли внимание пропорциям, детализации фигуры и упражнениям для спины. Когда участница посмотрела на фотографии прогресса, она написала, что результат кажется ей колоссальным и что сама не ожидала таких изменений. Для меня особенно ценно, когда девушка начинает видеть собственный прогресс.</p>
+            <blockquote>«Мне кажется результат колоссальный. Я даже не думала что такой результат 😍»</blockquote>
+            <div class="review-result">Оценка изменений приведена по словам самой участницы в переписке.</div>
           </div>
         </article>
 
         <article class="review-slide">
           <div class="review-visual">
-            <img class="review-photo review-photo--portrait" src="assets/case-training.webp" alt="Фотография участницы во время тренировки" loading="lazy" decoding="async">
-            <span class="review-image-label">Тренировочный процесс</span>
+            <img class="review-photo" src="assets/review-5.webp" alt="Оригинальный скриншот с историей годового прогресса участницы" loading="lazy" decoding="async">
+            <span class="review-image-label">Оригинальный отзыв о прогрессе за год</span>
           </div>
           <div class="review-copy">
             <div class="review-profile">
               <span class="review-profile-name">Участница программы</span>
-              <span class="review-profile-meta">Регулярные тренировки</span>
+              <span class="review-profile-meta">1 год тренировок</span>
             </div>
-            <div class="review-eyebrow">ИСТОРИЯ 03 / МОТИВАЦИЯ</div>
-            <h3>От первых изменений — к желанию двигаться дальше</h3>
-            <p>Одна из участниц прислала мне фотографию после тренировки. В переписке она поделилась, что старается соблюдать рекомендации и уже замечает, как меняется тело. А ещё написала, что теперь ей самой хочется больше ходить и тренироваться. Для меня это важный этап: движение постепенно становится частью повседневной жизни, а мотивация идти дальше появляется изнутри.</p>
-            <blockquote>«Уже вижу, как тело меняется 😍 Теперь хочется ходить, ходить и пахать»</blockquote>
-            <div class="review-result">Здесь важен не только внешний результат, но и появившаяся мотивация продолжать.</div>
+            <div class="review-eyebrow">ИСТОРИЯ 05 / ДОЛГОСРОЧНЫЙ РЕЗУЛЬТАТ</div>
+            <h3>Минус 9–10 кг за год последовательной работы</h3>
+            <p>В сообщении участница подвела итоги года тренировок: минус 9–10 кг. Она также рассказала, что регулярно следила за КБЖУ. На тренировках мы постепенно увеличивали рабочие веса и уделяли внимание спине. Такой результат складывается из регулярной работы и изменений, которые удаётся поддерживать со временем.</p>
+            <blockquote>«По моему прогрессу спустя 1 год тренировок: сбросила 9–10 кг»</blockquote>
+            <div class="review-result">Срок и результат указаны самой участницей в исходном сообщении.</div>
           </div>
         </article>
       </div>
@@ -300,12 +336,13 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
         <button class="review-arrow" type="button" data-review-step="-1" aria-label="Предыдущая история">←</button>
         <div class="review-dots" id="review-dots" aria-label="Выбрать историю"></div>
         <button class="review-arrow" type="button" data-review-step="1" aria-label="Следующая история">→</button>
-        <span class="review-count" id="review-count">01 / 03</span>
+        <span class="review-count" id="review-count">01 / 05</span>
       </div>
     </div>
-    <p class="review-note">Имена и возраст не указаны в исходных материалах, поэтому истории опубликованы анонимно. Результаты индивидуальны и не являются обещанием аналогичных изменений.</p>
+    <p class="review-note">Скриншоты отзывов сохранены в оригинальном виде. Имена и возраст не добавлены, поскольку их нет в исходных материалах. Результаты индивидуальны и не являются обещанием аналогичных изменений.</p>
   </div>
 </section>
+
 
 <section class="sec pricing" id="pricing"><div class="wrap"><div class="heading"><div><div class="kicker">Выбери свой формат</div><h2>Одна программа.<br/><span class="red">Три тарифа.</span></h2></div><p>Во всех тарифах — основная 30-дневная программа. Отличие — в формате обратной связи и персональной работе.</p></div><div class="price-grid">
 <article class="price-card"><div class="tier">01 / Самостоятельно</div><h3>Самостоятельный</h3><p>Для тех, кто готов заниматься в своём темпе без сопровождения.</p><div class="price">2 490 ₽</div><div class="price-sub">30 дней доступа</div><ul><li>15 домашних тренировок с объяснением техники</li><li>Вводные уроки и уроки по тренировкам</li><li>Уроки по питанию и его нормализации</li><li>Распорядок дня, сон и восстановление</li><li>Формирование полезных привычек</li><li>Сборник из 40 рецептов</li><li>Список продуктов на неделю</li></ul><a class="btn outline" href="https://voldemar.payform.ru/">Оплатить тариф <span class="arrow">↗</span></a></article>
