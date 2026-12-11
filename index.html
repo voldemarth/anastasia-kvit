@@ -176,23 +176,29 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 /* Nutrition heading: bring the supporting copy closer and give it more room without changing type size. */
 @media(min-width:741px){#nutrition .heading{justify-content:flex-start;gap:clamp(28px,3vw,48px)}#nutrition .heading>p{flex:1;max-width:500px;margin:0}}
 
-/* Participant reviews carousel */
+
+/* Participant case stories */
 .review-stories{overflow:hidden}
 .review-heading{align-items:end}
 .review-heading>p{max-width:470px}
 .review-slider{position:relative;margin-top:30px}
 .review-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none;outline:none}
 .review-track::-webkit-scrollbar{display:none}
-.review-slide{min-width:0;scroll-snap-align:start;display:grid;grid-template-columns:minmax(260px,.78fr) minmax(0,1.22fr);gap:clamp(24px,4vw,54px);align-items:center;padding:clamp(20px,3vw,34px);border:1px solid rgba(255,255,255,.09);border-radius:26px;background:linear-gradient(135deg,#1b1b1e 0%,#111113 100%);box-shadow:0 18px 55px rgba(0,0,0,.14)}
-.review-visual{position:relative;min-height:420px;height:clamp(420px,43vw,570px);display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:20px;background:radial-gradient(ellipse at 50% 30%,rgba(154,49,74,.18),transparent 65%),#080809;border:1px solid rgba(255,255,255,.07);padding:10px}
-.review-visual img{display:block;width:100%;height:100%;max-height:550px;object-fit:contain;object-position:center}
-.review-image-label{position:absolute;left:20px;bottom:18px;padding:7px 11px;border-radius:999px;background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.14);color:#e6e3e5;font-size:11px;letter-spacing:.04em}
-.review-copy{padding:10px 0;max-width:680px}
-.review-eyebrow{margin-bottom:18px;color:#e58a9b;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
-.review-copy h3{margin:0 0 18px;color:#fff;font-size:clamp(27px,3vw,40px);line-height:1.08;letter-spacing:-.035em;font-weight:800}
-.review-copy p{margin:0 0 18px;color:rgba(255,255,255,.78);font-size:16px;line-height:1.7}
-.review-copy blockquote{margin:0;padding:17px 20px;border-left:3px solid #d84a61;border-radius:0 14px 14px 0;background:rgba(255,255,255,.045);color:#fff;font-size:16px;line-height:1.55}
-.review-result{margin-top:20px;color:#e5a0ad;font-size:13px;line-height:1.55;font-weight:650}
+.review-slide{min-width:0;scroll-snap-align:start;display:grid;grid-template-columns:minmax(300px,.88fr) minmax(0,1.12fr);gap:clamp(28px,4.2vw,58px);align-items:center;padding:clamp(22px,3.2vw,38px);border:1px solid rgba(255,255,255,.09);border-radius:28px;background:linear-gradient(135deg,#1b1b1e 0%,#111113 100%);box-shadow:0 18px 55px rgba(0,0,0,.16)}
+.review-visual{position:relative;min-height:450px;height:clamp(450px,44vw,590px);display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:22px;background:#09090a;border:1px solid rgba(255,255,255,.08);padding:0}
+.review-photo{display:block;width:100%;height:100%;max-height:590px}
+.review-photo--portrait{object-fit:cover;object-position:center}
+.review-photo--compare{object-fit:contain;object-position:center;background:#101012}
+.review-image-label{position:absolute;left:18px;bottom:18px;padding:8px 12px;border-radius:999px;background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.16);color:#f2eff0;font-size:11px;letter-spacing:.04em}
+.review-copy{padding:10px 0;max-width:690px}
+.review-profile{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:22px}
+.review-profile-name{color:#fff;font-size:14px;font-weight:800}
+.review-profile-meta{padding:5px 10px;border:1px solid rgba(255,255,255,.13);border-radius:999px;color:rgba(255,255,255,.65);font-size:11px}
+.review-eyebrow{margin-bottom:14px;color:#e58a9b;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.review-copy h3{margin:0 0 18px;color:#fff;font-size:clamp(27px,3vw,39px);line-height:1.08;letter-spacing:-.035em;font-weight:800}
+.review-copy p{margin:0 0 20px;color:rgba(255,255,255,.78);font-size:16px;line-height:1.72}
+.review-copy blockquote{margin:0;padding:17px 20px;border-left:3px solid #d84a61;border-radius:0 14px 14px 0;background:rgba(255,255,255,.045);color:#fff;font-size:15px;line-height:1.6}
+.review-result{margin-top:16px;color:#e5a0ad;font-size:12px;line-height:1.55;font-weight:650}
 .review-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
 .review-arrow{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:#171719;color:#fff;font-size:21px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
 .review-arrow:hover{background:#29292d;border-color:rgba(255,255,255,.38);transform:translateY(-1px)}
@@ -200,9 +206,9 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 .review-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#5b5559;cursor:pointer;transition:width .2s,background .2s}
 .review-dot[aria-current="true"]{width:24px;border-radius:99px;background:#d84a61}
 .review-count{min-width:48px;color:rgba(255,255,255,.55);font-size:11px;font-variant-numeric:tabular-nums;letter-spacing:.08em}
-.review-note{max-width:760px;margin:15px auto 0;color:rgba(255,255,255,.48);font-size:12px;line-height:1.55;text-align:center}
-@media(max-width:850px){.review-slide{grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:22px}.review-visual{height:460px;min-height:360px}.review-copy p{font-size:15px}}
-@media(max-width:640px){.review-heading{align-items:start}.review-slider{margin-top:22px}.review-slide{grid-template-columns:1fr;gap:18px;padding:16px;border-radius:21px}.review-visual{height:auto;min-height:0;aspect-ratio:9/14;max-height:470px;padding:8px}.review-visual img{max-height:450px}.review-image-label{left:14px;bottom:13px;font-size:10px}.review-copy{padding:4px 2px 6px}.review-eyebrow{margin-bottom:12px;font-size:10px}.review-copy h3{font-size:27px;margin-bottom:12px}.review-copy p{font-size:14px;line-height:1.6;margin-bottom:14px}.review-copy blockquote{padding:14px 15px;font-size:14px}.review-result{margin-top:15px}.review-controls{gap:10px;margin-top:16px}.review-arrow{width:38px;height:38px}.review-note{font-size:11px;padding:0 10px}}
+.review-note{max-width:800px;margin:15px auto 0;color:rgba(255,255,255,.48);font-size:12px;line-height:1.55;text-align:center}
+@media(max-width:850px){.review-slide{grid-template-columns:minmax(240px,.85fr) minmax(0,1.15fr);gap:22px}.review-visual{height:460px;min-height:360px}.review-copy p{font-size:15px}}
+@media(max-width:640px){.review-heading{align-items:start}.review-slider{margin-top:22px}.review-slide{grid-template-columns:1fr;gap:20px;padding:16px;border-radius:22px}.review-visual{height:auto;min-height:0;aspect-ratio:4/5;max-height:470px}.review-photo{max-height:450px}.review-photo--compare{object-fit:contain}.review-image-label{left:14px;bottom:13px;font-size:10px}.review-copy{padding:4px 2px 6px}.review-profile{margin-bottom:15px}.review-eyebrow{margin-bottom:12px;font-size:9px}.review-copy h3{font-size:27px;margin-bottom:12px}.review-copy p{font-size:14px;line-height:1.65;margin-bottom:15px}.review-copy blockquote{padding:14px 15px;font-size:14px}.review-controls{gap:10px;margin-top:16px}.review-arrow{width:38px;height:38px}.review-note{font-size:11px;padding:0 10px}}
 @media(prefers-reduced-motion:reduce){.review-track{scroll-behavior:auto}.review-arrow,.review-dot{transition:none}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Roboto+Condensed:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet"></head><body>
 <header><div class="wrap nav"><a aria-label="Анастасия Квит — главная" class="logo" href="#home">КВИТ<span class="punct">.</span><small>АНАСТАСИЯ КВИТ</small></a><nav aria-label="Навигация" class="links" id="navlinks"><a href="#for">Для кого</a><a href="#program">Программа</a><a href="#video">Видео</a><a href="#author">О тренере</a><a href="#pricing">Тарифы</a><a href="#faq">Вопросы</a></nav><a class="btn" href="#pricing">Выбрать тариф <span class="arrow">↗</span></a><button aria-controls="navlinks" aria-expanded="false" aria-label="Открыть меню" class="menu" type="button">Меню ☰</button></div></header>
@@ -222,97 +228,82 @@ dialog{background:#171717;border-color:#444;color:#fff}dialog .btn.outline{color
 <section class="sec program" id="nutrition"><div class="wrap"><div class="heading"><div><div class="kicker">Питание и распорядок дня</div><h2>Питание —<br/><span class="red">80% успеха</span></h2></div><p>Учимся организовывать питание и повседневный режим без жёстких диет и лишений, не отказываясь от любимых сладостей. Разберёмся, как легко встроить полезные привычки в твой привычный ритм.</p></div><div class="program-grid"><div class="lesson"><span class="num">01</span><div><h3>Нормализация питания</h3><p>Учимся выстраивать сбалансированный рацион и понимать свои пищевые привычки.</p></div></div><div class="lesson"><span class="num">02</span><div><h3>40 рецептов</h3><p>Идеи для завтраков, обедов, ужинов, перекусов и десертов.</p></div></div><div class="lesson"><span class="num">03</span><div><h3>Список продуктов на неделю</h3><p>Понятная основа для покупок и организации питания.</p></div></div><div class="lesson"><span class="num">04</span><div><h3>Распорядок дня</h3><p>Сон, восстановление, движение и время для тренировок в реальной жизни.</p></div></div></div></div></section>
 <section class="sec" id="author"><div class="wrap"><div class="author"><div class="image-frame author-photo-frame"><img alt="Портрет Анастасии Квит в фитнес-клубе" decoding="async" loading="lazy" src="assets/kvit-trainer-selfie.webp"/></div><div class="bio"><div class="kicker">Автор курса</div><h2>Анастасия<br/><span class="red">Квит.</span></h2><p>Фитнес-тренер. В основе курса — практический подход к тренировкам, нормализации питания и формированию привычек, которые можно поддерживать в обычной жизни.</p><div class="bio-stats"><div><strong>14 лет</strong><span>в фитнесе</span></div></div><p>Выбирай самостоятельный формат или прохождение с обратной связью и индивидуальным сопровождением.</p><a class="btn outline" href="#pricing">Присоединиться к курсу <span class="arrow">↗</span></a></div></div></div></section>
 
+
 <section class="sec review-stories" id="reviews">
   <div class="wrap">
     <div class="heading review-heading">
       <div>
-        <div class="kicker">Отзывы и результаты</div>
+        <div class="kicker">Реальные истории</div>
         <h2>Истории <span class="red">участниц</span></h2>
       </div>
-      <p>Фрагменты обратной связи о тренировках, первых изменениях и результатах, к которым приходят шаг за шагом.</p>
+      <p>Не просто отзывы, а небольшие истории о процессе: над чем работали, что меняли и какие результаты участницы отмечают сами.</p>
     </div>
 
     <div class="review-slider">
-      <div class="review-track" id="review-track" tabindex="0" aria-label="Отзывы участниц. Используйте стрелки на клавиатуре или свайпайте для просмотра.">
+      <div class="review-track" id="review-track" tabindex="0" aria-label="Истории участниц. Используйте стрелки на клавиатуре или свайпайте для просмотра.">
         <article class="review-slide">
           <div class="review-visual">
-            <img src="assets/review-1.webp" alt="Фрагменты отзывов о дистанционном ведении и результатах" loading="lazy" decoding="async">
-            <span class="review-image-label">Фрагменты переписки</span>
-          </div>
-          <div class="review-copy">
-            <div class="review-eyebrow">ОТЗЫВЫ УЧАСТНИЦ · 01 / 05</div>
-            <h3>Дистанционный формат, который удобно встроить в жизнь</h3>
-            <p>В сообщениях участницы благодарят за дистанционное ведение и делятся своими результатами. В одном из отзывов девушка пишет, что сбросила 5 кг.</p>
-            <blockquote>«Спасибо тебе за дистанционное ведение, это настолько удобно ❤️»</blockquote>
-            <div class="review-result">В отзывах — первые заметные изменения и благодарность за поддержку.</div>
-          </div>
-        </article>
-
-        <article class="review-slide">
-          <div class="review-visual">
-            <img src="assets/review-2.webp" alt="Сообщение участницы о том, что она замечает изменения тела" loading="lazy" decoding="async">
-            <span class="review-image-label">Сообщение участницы</span>
-          </div>
-          <div class="review-copy">
-            <div class="review-eyebrow">ОТЗЫВ УЧАСТНИЦЫ · 02 / 05</div>
-            <h3>Появилось желание двигаться дальше</h3>
-            <p>Участница пишет, что уже замечает изменения тела. В переписке она также делится, что теперь ей хочется больше двигаться и продолжать тренировки.</p>
-            <blockquote>«Уже вижу, как тело меняется 😍 Теперь хочется ходить, ходить и пахать»</blockquote>
-            <div class="review-result">Маленькие изменения помогают почувствовать мотивацию продолжать.</div>
-          </div>
-        </article>
-
-        <article class="review-slide">
-          <div class="review-visual">
-            <img src="assets/review-3.webp" alt="Сообщение участницы об ощущениях в спине после тренировки" loading="lazy" decoding="async">
-            <span class="review-image-label">Сообщение после тренировки</span>
-          </div>
-          <div class="review-copy">
-            <div class="review-eyebrow">ОТЗЫВ УЧАСТНИЦЫ · 03 / 05</div>
-            <h3>Важно не только то, как ты выглядишь, но и как себя чувствуешь</h3>
-            <p>После занятия участница отмечает, что впервые за долгое время почувствовала спину и смогла расправить плечи. Она благодарит за тренировку и терпение, а также пишет, что хочет научиться выполнять упражнения правильно.</p>
-            <blockquote>«Впервые за очень долгое время, кажется, я чувствую свою спину и даже могу развести плечи!»</blockquote>
-            <div class="review-result">Внимание к технике и ощущениям во время движения.</div>
-          </div>
-        </article>
-
-        <article class="review-slide">
-          <div class="review-visual">
-            <img src="assets/review-4.webp" alt="Фотографии прогресса и переписка об изменениях фигуры" loading="lazy" decoding="async">
-            <span class="review-image-label">Фото прогресса и переписка</span>
-          </div>
-          <div class="review-copy">
-            <div class="review-eyebrow">ОТЗЫВ УЧАСТНИЦЫ · 04 / 05</div>
-            <h3>Результат, который приятно удивляет</h3>
-            <p>На скриншоте участница сравнивает фотографии и делится впечатлениями от изменений. В переписке она признаётся, что сама не ожидала такого результата.</p>
-            <blockquote>«Мне кажется, результат колоссальный. Я даже не думала, что такой результат 😍»</blockquote>
-            <div class="review-result">На сторис также отмечены регулярность, дисциплина и питание.</div>
-          </div>
-        </article>
-
-        <article class="review-slide">
-          <div class="review-visual">
-            <img src="assets/review-5.webp" alt="Итоги участницы после года тренировок" loading="lazy" decoding="async">
+            <img class="review-photo review-photo--portrait" src="assets/case-year.webp" alt="Фотография участницы после года тренировок" loading="lazy" decoding="async">
             <span class="review-image-label">Прогресс за 1 год</span>
           </div>
           <div class="review-copy">
-            <div class="review-eyebrow">ДОЛГОСРОЧНЫЙ РЕЗУЛЬТАТ · 05 / 05</div>
-            <h3>Изменения, которые складываются со временем</h3>
-            <p>В этом сообщении участница подводит итог году тренировок: пишет о снижении веса на 9–10 кг и размере одежды XS, а также рассказывает о своих привычках и самочувствии.</p>
-            <blockquote>«По моему прогрессу спустя 1 год тренировок: сбросила 9–10 кг»</blockquote>
-            <div class="review-result">Это результат длительной работы за год, а не обещание результата за 30 дней.</div>
+            <div class="review-profile">
+              <span class="review-profile-name">Участница программы</span>
+              <span class="review-profile-meta">1 год тренировок</span>
+            </div>
+            <div class="review-eyebrow">ИСТОРИЯ 01 / ДОЛГОСРОЧНЫЙ РЕЗУЛЬТАТ</div>
+            <h3>Минус 9–10 кг за год — результат последовательной работы</h3>
+            <p>В течение года мы последовательно работали над физической формой: постепенно увеличивали рабочие веса и уделяли отдельное внимание спине. В питании участница придерживалась подсчёта КБЖУ. Спустя год она сама подвела итоги: минус 9–10 кг и размер одежды XS. Для меня важно, что за этими цифрами стоит длительная работа, а не попытка получить быстрый результат за несколько недель.</p>
+            <blockquote>«По моему прогрессу спустя 1 год тренировок: сбросила 9–10 кг. Размер одежды XS»</blockquote>
+            <div class="review-result">Результат и срок указаны самой участницей в её сообщении.</div>
+          </div>
+        </article>
+
+        <article class="review-slide">
+          <div class="review-visual">
+            <img class="review-photo review-photo--compare" src="assets/case-before-after.webp" alt="Фотографии прогресса участницы до и после" loading="lazy" decoding="async">
+            <span class="review-image-label">Фото прогресса</span>
+          </div>
+          <div class="review-copy">
+            <div class="review-profile">
+              <span class="review-profile-name">Участница программы</span>
+              <span class="review-profile-meta">Работа над формой</span>
+            </div>
+            <div class="review-eyebrow">ИСТОРИЯ 02 / ИЗМЕНЕНИЯ ФИГУРЫ</div>
+            <h3>Когда сама участница замечает большие изменения</h3>
+            <p>В этой работе мы делали акцент на пропорциях, детализации фигуры и работе со спиной. Когда участница прислала мне фотографии прогресса, она написала, что результат кажется ей колоссальным и что сама не ожидала таких изменений. Для меня особенно ценно, когда девушка начинает замечать собственный прогресс и с интересом продолжает работу.</p>
+            <blockquote>«Мне кажется, результат колоссальный. Я даже не думала, что такой результат 😍»</blockquote>
+            <div class="review-result">В отзыве участница сама оценивает изменения как очень заметные.</div>
+          </div>
+        </article>
+
+        <article class="review-slide">
+          <div class="review-visual">
+            <img class="review-photo review-photo--portrait" src="assets/case-training.webp" alt="Фотография участницы во время тренировки" loading="lazy" decoding="async">
+            <span class="review-image-label">Тренировочный процесс</span>
+          </div>
+          <div class="review-copy">
+            <div class="review-profile">
+              <span class="review-profile-name">Участница программы</span>
+              <span class="review-profile-meta">Регулярные тренировки</span>
+            </div>
+            <div class="review-eyebrow">ИСТОРИЯ 03 / МОТИВАЦИЯ</div>
+            <h3>От первых изменений — к желанию двигаться дальше</h3>
+            <p>Одна из участниц прислала мне фотографию после тренировки. В переписке она поделилась, что старается соблюдать рекомендации и уже замечает, как меняется тело. А ещё написала, что теперь ей самой хочется больше ходить и тренироваться. Для меня это важный этап: движение постепенно становится частью повседневной жизни, а мотивация идти дальше появляется изнутри.</p>
+            <blockquote>«Уже вижу, как тело меняется 😍 Теперь хочется ходить, ходить и пахать»</blockquote>
+            <div class="review-result">Здесь важен не только внешний результат, но и появившаяся мотивация продолжать.</div>
           </div>
         </article>
       </div>
 
       <div class="review-controls">
-        <button class="review-arrow" type="button" data-review-step="-1" aria-label="Предыдущий отзыв">←</button>
-        <div class="review-dots" id="review-dots" aria-label="Выбрать отзыв"></div>
-        <button class="review-arrow" type="button" data-review-step="1" aria-label="Следующий отзыв">→</button>
-        <span class="review-count" id="review-count">01 / 05</span>
+        <button class="review-arrow" type="button" data-review-step="-1" aria-label="Предыдущая история">←</button>
+        <div class="review-dots" id="review-dots" aria-label="Выбрать историю"></div>
+        <button class="review-arrow" type="button" data-review-step="1" aria-label="Следующая история">→</button>
+        <span class="review-count" id="review-count">01 / 03</span>
       </div>
     </div>
-    <p class="review-note">Здесь собраны предоставленные фрагменты переписок. Текст рядом с ними кратко передаёт содержание отзывов; результаты и сроки индивидуальны.</p>
+    <p class="review-note">Имена и возраст не указаны в исходных материалах, поэтому истории опубликованы анонимно. Результаты индивидуальны и не являются обещанием аналогичных изменений.</p>
   </div>
 </section>
 
@@ -481,6 +472,7 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
 })();;
 </script>
 
+
 <script>
 (function(){
   const track=document.getElementById('review-track');
@@ -495,7 +487,7 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
     const dot=document.createElement('button');
     dot.type='button';
     dot.className='review-dot';
-    dot.setAttribute('aria-label','Открыть отзыв '+(index+1));
+    dot.setAttribute('aria-label','Открыть историю '+(index+1));
     dot.addEventListener('click',function(){goTo(index)});
     dotsWrap.appendChild(dot);
   });
@@ -506,19 +498,18 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
   }
   function goTo(index){
     current=(index+slides.length)%slides.length;
-    track.scrollTo({left:slides[current].offsetLeft-track.offsetLeft,behavior:'smooth'});
+    track.scrollTo({left:slides[current].offsetLeft,behavior:'smooth'});
     update();
   }
-  prev.addEventListener('click',function(){goTo(current-1)});
-  next.addEventListener('click',function(){goTo(current+1)});
+  if(prev)prev.addEventListener('click',function(){goTo(current-1)});
+  if(next)next.addEventListener('click',function(){goTo(current+1)});
   let scrollTimer;
   track.addEventListener('scroll',function(){
     window.clearTimeout(scrollTimer);
     scrollTimer=window.setTimeout(function(){
-      const left=track.scrollLeft;
       let nearest=0,dist=Infinity;
       slides.forEach(function(slide,index){
-        const d=Math.abs((slide.offsetLeft-track.offsetLeft)-left);
+        const d=Math.abs(slide.offsetLeft-track.scrollLeft);
         if(d<dist){dist=d;nearest=index}
       });
       current=nearest;update();
@@ -529,7 +520,7 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
     if(event.key==='ArrowLeft'){event.preventDefault();goTo(current-1)}
   });
   window.addEventListener('resize',function(){
-    track.scrollTo({left:slides[current].offsetLeft-track.offsetLeft,behavior:'auto'});
+    track.scrollTo({left:slides[current].offsetLeft,behavior:'auto'});
   });
   update();
 })();
